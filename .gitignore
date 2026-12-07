@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+chroma/
+uploads/
+index.db
+*.pdf
